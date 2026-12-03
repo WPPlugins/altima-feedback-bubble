@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Altima Feedback Bubble
  * Description:       A draggable feedback bubble for your site. Visitors and testers report bugs, feature requests and more with an annotated screenshot or a screen recording; you triage, reply and hand the work to your developer or AI coding agent from one admin inbox.
- * Version:           1.1.1
+ * Version:           1.1.2
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Altima Web
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FEEDBACK_BUBBLE_VERSION', '1.1.1' );
+define( 'FEEDBACK_BUBBLE_VERSION', '1.1.2' );
 define( 'FEEDBACK_BUBBLE_DB_VERSION', '2' );
 define( 'FEEDBACK_BUBBLE_FILE', __FILE__ );
 define( 'FEEDBACK_BUBBLE_DIR', plugin_dir_path( __FILE__ ) );

@@ -578,7 +578,7 @@
 		if ( cfg.loggedIn ) {
 			return;
 		}
-		api( 'form-stamp' ).then( function ( data ) {
+		api( '/form-stamp' ).then( function ( data ) {
 			formStamp = ( data && data.stamp ) || '';
 		} ).catch( function () {} );
 	}

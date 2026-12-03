@@ -4,7 +4,7 @@ Tags: feedback, bug report, screenshot, screen recording, website feedback
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -157,6 +157,9 @@ The automatic screenshot uses [modern-screenshot](https://github.com/qq15725/mod
 
 == Changelog ==
 
+= 1.1.2 =
+* Fix: the spam time trap's signed server time (new in 1.1.1) is now actually fetched; 1.1.1 requested a wrong address and fell back to the browser's own timer.
+
 = 1.1.1 =
 Security release.
 * Reports are handed to AI coding agents as clearly marked untrusted data that the report text cannot break out of, and a report from a visitor, an ordinary user or an app no longer starts the agent automatically without a person (only reports from people who can manage feedback do).
@@ -178,6 +181,9 @@ Security release.
 * First release.
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+Small fix: the spam check's server-side timer now works as intended.
 
 = 1.1.1 =
 Security release: please update. Hardens the AI hand-off, the Agent API and the emails to visitors.
