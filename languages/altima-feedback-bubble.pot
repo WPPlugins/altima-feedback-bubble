@@ -1,0 +1,1941 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Altima Feedback Bubble\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: altima-feedback-bubble\n"
+
+#: includes/class-feedback-bubble-admin.php
+msgid "%1$s moved it on the board: %2$s → %3$s"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%1$s on %2$s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "%1$s · %2$s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%s answered on this report."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%s is working on this report."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%s merged the approved fix. Ship it as described below, then mark the report resolved."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%s posted an update."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%s priority"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%s says the work is done. Check the proposed solution below, test it, and mark the report resolved when you are happy with it."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%s sent a new report."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "(logged-in user)"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "(optional)"
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "(unnamed)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "0 = no daily limit. There is always a short-term limit of 8 reports per 15 minutes."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "A crash report needs an exception type, a message or a stack trace."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "A hidden trap field also catches bots that fill in every field."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "A tester sends a report from the bubble."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "A text prompt {\"text\": …} (Claude Code routines and other AI run triggers)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "AI"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "AI agent"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "AI agent started: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "AI agent update: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "AI hand-off"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "AI working"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Access token"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Acknowledged"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Active key %1$s, created %2$s."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Add"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Add a webhook URL"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Add a webhook URL in Settings → AI first."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Add an app"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Add app and create its key"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Add more information…"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Added to every task brief. Tell the agent where the code lives and your rules, e.g. \"Theme code is in wp-content/themes/my-child. Never edit plugins from wordpress.org. Commit to a branch named fix/feedback-ID.\""
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Admin area"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Agent key"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Agent key revoked. Agents using it can no longer connect."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Agent keys and setup instructions →"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Agent working"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Akismet is active and connected."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Akismet is not active or not connected, so this check is skipped."
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "All"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "All priorities"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "All types"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Also show the bubble inside wp-admin"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Always start the agent at once when a task is sent to AI, also for automatic hand-off"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "An anonymous visitor"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "An app"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Any logged-in user"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "App"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "App added. Copy its key now — it will not be shown again."
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "App crash"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "App removed. Its key no longer works; its reports stay in the inbox."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "App version"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "App versions: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Applies to visitors who are not logged in. Logged-in users are identified automatically."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Approve and merge"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Approve: the agent merges its pull request and marks the report “Ready to ship” (you still release or upload it). Ask: it answers, or changes the same branch. Reject: closes the report; the agent is not started."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Approved: the agent merges the fix and marks it “Ready to ship”."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Apps"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Apps send their version, the operating system, the device model and language, and the crash details. Send a user's email only if they agreed to it, and mention crash reporting in your app's privacy policy."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Are you sure?"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Ask for name and email (email required)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Ask for name and email (optional)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Ask the agent"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Assigned to"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Attach JavaScript console errors from the page"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Attachments"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Automatic hand-off"
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Automatic: "
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Back to the inbox"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Blocked senders"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Board"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Board view"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Bots"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Bottom left"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Bottom right"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Box"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Browser"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Bubble"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Bug"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Came from"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Check the page"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Check visitor reports with Akismet"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Choose Approve, Ask or Reject."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Claimed by AI agent %s."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Claude Code routine: in claude.ai/code/routines, edit the routine, add an API trigger, and paste its URL here and its token below. The plugin sends the task as text with the headers Claude needs."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Click the part of the page you mean. Press Esc to cancel."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Close"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Closed"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Colour"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Comma-separated. Empty = the site admin email (%s)."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Connect your agent"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Connect your mobile or desktop apps. They send crash reports and in-app feedback straight into this inbox. Repeated crashes are grouped into one report with a count, and a crash that comes back after you resolved it is reopened as a regression."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Connected apps"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Console errors"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Console errors captured"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Content / typo"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Conversation"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Conversation & activity"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Copied to clipboard"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Copy"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Copy brief"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Copy instructions"
+msgstr ""
+
+#: includes/class-feedback-bubble-media.php
+msgid "Could not create the storage folder."
+msgstr ""
+
+#: includes/class-feedback-bubble-media.php
+msgid "Could not save the attachment."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Could not save your report. Please try again."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Could not update. Reload and try again."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Crash"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Crash is back: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Crashes are grouped by exception type and the first lines of the stack trace, without line numbers, so the same bug stays one report across app versions."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Create agent key"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Critical"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Delete"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Delete all reports, attachments and settings when the plugin is deleted"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Delete permanently"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Delete report"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Delete the selected reports and their attachments permanently?"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Delete this report and its attachments permanently?"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Description"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Design / layout"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Details"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Device"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Do not ask"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Download .md"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Download recording"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Drag a card to another column to change its status. Dropping a card on “With AI” sends it to your AI agent."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Drag to move"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Draw on the screenshot to highlight the problem."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Each person can drag the bubble anywhere; their position is remembered in their browser."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Element"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Element:"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Email"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Email reporters when you reply or mark their report resolved"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Email the team about new reports, reporter replies and AI agent updates"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Emails"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Endpoint: POST %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Environment"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Every report has “Copy brief” and “Download .md” buttons. Paste the brief into any AI chat or give the file to a developer."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Every time you send a task to AI, Altima Feedback Bubble POSTs it as JSON to your webhook (n8n, Zapier, Make, a CI job, or your own server). The body is signed: verify the X-Feedback-Bubble-Signature header (sha256 HMAC of the raw body with your webhook secret)."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Everyone, including visitors"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Feature request"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Feedback"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Feedback board"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Feedback bubble"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Feedback inbox"
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Feedback is not available to you."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Feedback settings"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Filter"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Filter by priority"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Filter by type"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Fix ready for review: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Follow the run: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Free and privacy-friendly; most visitors never see a puzzle. Create a widget in your Cloudflare account under Turnstile and paste its keys here. Only shown to visitors who are not logged in."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "General"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Give your coding agent the key and these instructions, e.g. paste them into CLAUDE.md, AGENTS.md or your agent’s system prompt:"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Guest"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Hand off to AI"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Hide"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Hide for this visit"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "High"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "How the workflow runs"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "If it still does not work for you, send a new report from the feedback bubble."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "If your host strips the Authorization header, send the key as X-Feedback-Bubble-Key instead."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Ignore reports sent faster than a person could fill in the form"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Improvement"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "In progress"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Inbox"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Include my microphone"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Instructions for the agent (optional)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Internal note (not shown or emailed to the reporter)"
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Invalid or missing agent key."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Invalid or missing app key."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "It posts what it changed and sets “Needs review”. You get an email."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Key"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Label"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Language"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Language of the bubble, these admin screens and the emails. Pick a language to use it even if WordPress itself is set to another one."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Largest attachment"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Last report"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Last sent %s."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Let reporters choose a priority"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "List view"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Longest recording"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Low"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Manage"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Mark as: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Mark this report as spam and block its sender from sending more reports?"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Marked as spam. This sender can no longer send reports."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Merged, ready to ship: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Message from the agent"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Middle left"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Middle right"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Minimum seconds"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Most links allowed"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Moved back to the inbox."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "My reports"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Name"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Needs review"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "New"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "New %1$s: %2$s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "New agent key created. Copy it now — it will not be shown again."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "New report"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "No agent is connected yet. Create an agent key or a webhook on the AI agent screen — or copy the brief below into any AI assistant."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "No apps yet. Add one on the right."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "No details given."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "No key yet. The agent needs one to read tasks and post results."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "No replies yet."
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "No reports here. When someone uses the feedback bubble, their report shows up in this inbox."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "No webhook URL configured."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "No “start now” URL is set up."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Nobody was emailed and it will not be sent to AI."
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Normal"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Not spam"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Note added."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Note from the team"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Notifications"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Off"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Off by default. When on, the text, name, email, IP address and browser of each visitor report are sent to Akismet (Automattic) to check for spam."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Off — I decide what goes to AI"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Offer to include the microphone in recordings"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "One email address per line, or @domain.com to block a whole domain. Reports from these senders are silently ignored."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "One per line as key|Label, e.g. \"bug|Bug\" or \"seo|SEO issue\". The first one is selected by default. Reports of type \"bug\" can be auto-queued for AI."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Only users with the roles below"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Open"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Open by type"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Open the original report"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Open the page"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Open the report"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Option A — Pull (recommended for coding agents)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Option B — Push (webhook)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Option C — By hand"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Optional. If your agent runs on a schedule, give the URL that starts a run, e.g. a Claude Code routine’s API trigger, a GitHub Actions or n8n/Zapier webhook, or your own agent server. Reports then get a “Send and start the agent now” button."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Optional. Sent as “Authorization: Bearer …”. It is stored in the database and never shown again."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Optional. Tasks you send to AI are POSTed here as JSON (n8n, Zapier, Make, GitHub Actions dispatch relay, your own agent server)."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Original report"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Other"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Page"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Pen"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Pixel ratio"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Platform"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Please add a short summary or some details."
+msgstr ""
+
+#: includes/class-feedback-bubble-spam.php
+msgid "Please complete the security check and try again."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Please describe what you want to report."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Please enter a valid email address so we can follow up."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Please enter your email address."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Please give the app a name."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Please log in."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Please wait for the security check to finish."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Please write a message."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Point at element"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Priority"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Privacy"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Proposed solution"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Question"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Queue every new report for AI"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Queue every new “bug” report for AI"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Queue for the next run"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Queued"
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Queued and sent to the webhook (HTTP %d)."
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Queued for AI"
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Queued for the AI agent. It can pick the task up through the Agent API."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Queued, but the agent could not be started: %s. It will pick the task up on its next scheduled run."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Queued, but the webhook failed: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Ready to ship"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Received"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Record video"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Recording"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Referrer"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Regression: this crash happened again after it was marked resolved (app version %s)."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reject"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reject the agent’s work and close this report as “Won’t fix”?"
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Rejected the agent’s work."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Rejected. The report is closed as “Won’t fix”; the agent’s branch was left as it is."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Remove"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Remove this app? Its key stops working immediately."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Replace key"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Reply"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reply sent."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Reply to your feedback #%d"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Reply to your feedback: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Report"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Report deleted."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Report not found"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Report not found."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Report types"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Reported by"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reporter"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Reporter replied: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reports are only sent to an AI agent or webhook if you connect one, and only to Akismet or Cloudflare Turnstile if you turn those spam checks on. Tasks sent to an agent include the report, page URL, browser details, console errors, the reporter’s name and role (never their email), your notes, and signed links to the screenshot and recording that expire after 7 days."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reports per page"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reports per visitor per day"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Reports with more links than this go to Spam. 0 = no limit."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Resolved"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Resolved: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Resolved: your feedback #%d"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Review the agent’s work"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Revoke"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Revoke the key? Connected agents will stop working."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Roles"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Same as WordPress (site language, or your profile language in wp-admin)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Saved — leave empty to keep it"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Saved — type a new one to change it"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Saved."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Screen"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Screen capture was cancelled or is not supported in this browser. You can upload an image instead."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Screen recording"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Screen recording (video)"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Screenshot"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Screenshot from the reporter"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Screenshot of the page, with drawing tools"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Screenshots & video"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Screenshots and recordings use the browser’s built-in screen capture (Chrome, Edge, Firefox, Safari on desktop). The browser asks the reporter for permission each time."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Scroll"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Search reports"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Secret key"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Security check"
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Send a message, a status, or both."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Send and start the agent now"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Send another"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Send feedback"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Send notifications to"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Send reports from your app"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Send reports to an AI coding agent (Claude Code, Cursor, Copilot agents, n8n/Zapier flows, or your own script). The agent reads the task, fixes the code, and posts its result back here for you to review. A human always has the final say: the agent can only move a task to “Needs review”."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Send test event"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Send the app key in the X-Feedback-Bubble-App-Key header (or as Authorization: Bearer). The body is JSON. Use \"kind\": \"crash\" for crashes, or \"kind\": \"feedback\" with type, title, description and optionally user_email for an in-app feedback form (send it as multipart form data to attach a \"screenshot\" image)."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Send to AI again"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Send to AI agent"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Sent"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Sent by %1$s on %2$s"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Sent by Altima Feedback Bubble."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Sent to the AI agent %s ago."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Sent to the agent."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Set up"
+msgstr ""
+
+#: altima-feedback-bubble.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Short summary"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Show"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Show the feedback bubble"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Show the screenshot inside the emails to your team"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Show us"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Shown next to the icon. Leave empty for an icon-only bubble."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Site key"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Spam"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Spam filters"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Spam protection"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Spam: block this sender"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Stack trace"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Standing instructions"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Start right away"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Starting position"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Status"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Status: %1$s → %2$s"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Stop recording"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "Store it in the app's build configuration (not in source control)."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "System"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Take the screenshot automatically when the bubble is opened"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Taking a screenshot…"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Task brief (Markdown)"
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Task not found."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Team"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Team emails show the screenshot itself and every detail of the report: description, page, browser and device, the element picked, all console errors, the full crash details, the whole conversation and what the AI agent proposes. The screen-recording link opens only for logged-in team members."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Thank you! Your feedback was sent."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Thanks for your feedback. The issue you reported has been marked as resolved."
+msgstr ""
+
+#: includes/class-feedback-bubble-media.php
+msgid "That file type is not allowed."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "The AI agent was started now (HTTP %d)."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "The agent claims the task (status: AI working) and fixes the code."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "The agent may only set these statuses: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "The agent picks it up on its next run. To start it right away, add a “start now” URL under Settings → AI hand-off."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "The agent starts right away (set under Settings → AI hand-off)."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "The agent was already started for this task less than a minute ago."
+msgstr ""
+
+#: includes/class-feedback-bubble-media.php
+msgid "The attachment did not upload. It may be larger than the server allows."
+msgstr ""
+
+#: includes/class-feedback-bubble-media.php
+msgid "The attachment is larger than %d MB."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "The feedback bubble is switched off, so nobody can send reports yet."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "The file is too large."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "The links work for people who can manage feedback, while logged in."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps-admin.php
+msgid "The new app key — copy it now, it will not be shown again:"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "The page address, your browser details and any page errors are attached automatically."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "The task as JSON (webhooks, n8n, Zapier, your own server)"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "The visible part of the page is captured in the browser, without a permission prompt, also on phones. Password fields are left blank. Nothing is sent unless the reporter sends the report, and they can remove the screenshot."
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "The webhook answered HTTP %d."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "These checks apply to visitors who are not logged in. Logged-in users are trusted. Reports caught as spam are kept under the Spam view in the inbox: nobody is emailed and they are never sent to AI."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "This crash was marked fixed, but the app reported it again, so the report was reopened."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "This report is marked as spam"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "This reporter left no email address, so replies are saved here but cannot be emailed."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "This task is %s; a person has to send it to the AI again first."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "This task is %s; the agent cannot change its status."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Time zone"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Tip: create a “Tester” user for your client and tick their role here."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "To let your AI agent fix it, open the report and choose “Send to AI agent”."
+msgstr ""
+
+#: includes/class-feedback-bubble-rest.php
+msgid "Too many messages. Please wait a few minutes."
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Too many reports in a short time. Please try again in a few minutes."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Turn it on in Settings"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Turn off to keep attachments for logged-in testers only."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Turn this on while the site is being built or tested, and off when you no longer want feedback."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Type"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Unblock all of them when I save"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Undo"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-feedback-bubble-media.php
+msgid "Unknown attachment type."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Upload an image file (fallback for phones and older browsers)"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Upload image"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Use the words in Settings → Discussion → Disallowed Comment Keys"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Used to sign each request (X-Feedback-Bubble-Signature: sha256=HMAC). Clear the field and save to keep the current one; type a new value to change it."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Useful when testing plugin settings screens."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "User"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Viewport"
+msgstr ""
+
+#: includes/class-feedback-bubble-list-table.php
+msgid "Visit page"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Visitor attachments"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Visitor email"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Visitors may attach screenshots, recordings and images"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Waiting for your review"
+msgstr ""
+
+#: includes/class-feedback-bubble-apps.php
+msgid "Web app"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Webhook answered HTTP %d."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Webhook failed: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Webhook secret"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Webhook: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "What did you do, what did you expect, and what happened instead?"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "What happened just before"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "What to send"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "What would you like to report?"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "When"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Who can send feedback"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "With AI"
+msgstr ""
+
+#: includes/class-feedback-bubble-settings.php
+msgid "Won't fix"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Write a reply to the reporter, or an internal note for your team and the AI agent…"
+msgstr ""
+
+#: includes/class-feedback-bubble-ai.php
+msgid "Write your question or the changes you want first."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "You"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "You can answer by replying in the feedback bubble on the site."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "You check the fix, reply to the reporter, and mark it Resolved — they are notified."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "You have a reply to the feedback you sent."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "You have not sent any reports yet."
+msgstr ""
+
+#: includes/class-feedback-bubble-spam.php
+msgid "You have sent the most reports allowed for today. Please try again tomorrow."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "You triage it, add notes, and click “Send to AI agent” (or drag it to “With AI” on the board)."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "You wrote"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Your browser will ask what to share — choose this tab."
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Your email"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "Your name"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Your new agent key — copy it now, it will not be shown again:"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Your question, the changes you want, or a note with your approval"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Your reply"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "Your report"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Your server accepts uploads up to %s; larger files will fail no matter what you set here."
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "a guest"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "and mark: %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "assigned → %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-frontend.php
+msgid "e.g. Checkout button does nothing"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "e.g. Fix only the CSS in the child theme. Do not touch checkout logic."
+msgstr ""
+
+#: includes/class-feedback-bubble-spam.php
+msgid "flagged by Akismet"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "internal"
+msgstr ""
+
+#: includes/class-feedback-bubble-spam.php
+msgid "marked by an administrator"
+msgstr ""
+
+#: includes/class-feedback-bubble-spam.php
+msgid "matches your Disallowed Comment Keys"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "nobody"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "not spam"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "priority → %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "screen %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "seconds"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "sender blocked"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "status %1$s → %2$s"
+msgstr ""
+
+#: includes/class-feedback-bubble-spam.php
+msgid "too many links"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "type → %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "window %s"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "— Unassigned —"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "— keep status —"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "“Point at element” — reporter clicks the broken part of the page"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "“Start now” URL"
+msgstr ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "“Start now” calls your agent at once instead of waiting for its schedule."
+msgstr ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%d console error"
+msgid_plural "%d console errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "%d report updated."
+msgid_plural "%d reports updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-feedback-bubble-notify.php
+msgid "%d time"
+msgid_plural "%d times"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "%d visitor is blocked by their (hashed) IP address."
+msgid_plural "%d visitors are blocked by their (hashed) IP address."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-feedback-bubble-admin.php
+msgid "Happened %1$d time · first %2$s · last %3$s"
+msgid_plural "Happened %1$d times · first %2$s · last %3$s"
+msgstr[0] ""
+msgstr[1] ""
